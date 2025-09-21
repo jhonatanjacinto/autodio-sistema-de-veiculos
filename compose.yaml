@@ -1,0 +1,7 @@
+﻿services:
+  autodio.api:
+    image: autodio.api
+    build:
+      context: .
+      dockerfile: src/AutoDio.Api/Dockerfile
+
